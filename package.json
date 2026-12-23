@@ -1,0 +1,13 @@
+﻿{
+  "name": "github-advanced-security-lab",
+  "version": "1.0.0",
+  "description": "Hands-on GitHub Advanced Security learning lab",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
